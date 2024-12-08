@@ -1,4 +1,4 @@
 
 
 
-The name is currently W.I.P.
+The name is Very Short Simple Shape Shift Game.
