@@ -19,7 +19,7 @@ func _ready() -> void:
 	var space_label := Label.new()
 	space_label.text = "\n"
 	credit_lst.add_child(space_label.duplicate() )
-		
+
 	for asset in asset_credits:
 		var title := asset["source name"] as String
 		var author := asset["creator name"] as String
